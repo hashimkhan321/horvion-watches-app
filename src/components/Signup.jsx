@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import './Login.css'; // ✅ Signup.css - Delete - Sho - Login.css - Ba - Use - Kegi!
+import './login.css'; // ✅ Signup.css - Delete - Sho - Login.css - Ba - Use - Kegi!
 
 function Signup({ setPage, setUser }) {
   const [name, setName] = useState('');
